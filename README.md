@@ -2,6 +2,8 @@
 
 A calm, single-column reader for revision notes. Drop in a PDF or Markdown file and the paragraph in the middle of the screen stays lit while everything else fades.
 
+**Live:** https://g93-32.github.io/Zen_Mode/
+
 - **No accounts.** Sheets are stored in the browser (IndexedDB); settings and reading position in localStorage. Nothing is uploaded anywhere.
 - **PDF import** runs entirely in the browser with pdf.js. Font sizes and bold weights are turned back into `#` / `##` headings and `**Term** - definition` lines, and wide gaps become tables. Scanned PDFs (images, no text) are rejected with a message. Any conversion slips can be fixed with **Edit text** in the library.
 - Built to [ZEN_MODE_SPEC.md](ZEN_MODE_SPEC.md).
