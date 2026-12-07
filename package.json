@@ -1,0 +1,26 @@
+{
+  "name": "zen-mode",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.0",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
